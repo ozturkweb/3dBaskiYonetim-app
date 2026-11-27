@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/lisans-Ticari-1d9e75?style=flat-square)](https://www.ozturk-web.com/portfolyo-detay/baski-yonetim-paneli)
 [![Website](https://img.shields.io/badge/web-ozturk--web.com-f59e0b?style=flat-square)](https://www.ozturk-web.com)
 
-[⬇ İndir](#kurulum) · [📸 Ekran Görüntüleri](#ekran-görüntüleri) · [✨ Özellikler](#özellikler) · [📰 Tanıtım Yazısı](https://www.ozturk-web.com/haber/yerli-yazilim-baskiyonetim-v1-0-yayinlandi-3d-yazici-isletmeleri-icin-tam-cozum)
+[⬇ İndir](https://github.com/ozturkweb/3dBaskiYonetim-app/releases/latest) · [📸 Ekran Görüntüleri](#ekran-görüntüleri) · [✨ Özellikler](#özellikler) · [📰 Tanıtım Yazısı](https://www.ozturk-web.com/haber/yerli-yazilim-baskiyonetim-v1-0-yayinlandi-3d-yazici-isletmeleri-icin-tam-cozum)
 
 </div>
 
